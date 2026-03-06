@@ -1,0 +1,7 @@
+{
+  "name": "Nail Studio Pro",
+  "description": "Plataforma profissional para nail designers com gestão de agenda, clientes, financeiro e recibos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

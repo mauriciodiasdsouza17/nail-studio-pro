@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #0A1129;
+  --secondary-color: #DDBA78;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.mask-data {
+  filter: blur(5px);
+  transition: filter 0.2s ease;
+}
+
+.mask-data:hover {
+  filter: blur(2px);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+/* Estilos para scrollbars finas e elegantes */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
+
+/* Classes utilitárias dinâmicas */
+.bg-primary {
+  background-color: var(--primary-color);
+}
+
+.text-primary {
+  color: var(--primary-color);
+}
+
+.bg-secondary {
+  background-color: var(--secondary-color);
+}
+
+.text-secondary {
+  color: var(--secondary-color);
+}
+
+.border-secondary {
+  border-color: var(--secondary-color);
+}
